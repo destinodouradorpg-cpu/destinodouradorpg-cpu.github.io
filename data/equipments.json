@@ -1,0 +1,1438 @@
+{
+  "categories": {
+    "bladed-weapons": "🗡 Armas Brancas",
+    "ranged-weapons": "🏹 Armas à Distância",
+    "fire-weapons": "🔫 Armas de Fogo",
+    "arcane-weapons": "🪄 Armas Arcanas",
+    "clothing-armor": "🪖 Vestimentas/Armaduras",
+    "shields": "🛡 Escudos",
+    "tools": "🛠 Ferramentas",
+    "consumables": "🍸 Consumíveis"
+  },
+
+  "damage-types": {
+    "piercing": "Perfurante",
+    "cutting": "Cortante",
+    "impact": "Impacto"
+  },
+
+  "sizes": {
+    "third_miniscule": "3xMinúsculo",
+    "miniscule": "Minúsculo",
+    "small": "Pequeno",
+    "medium": "Médio",
+    "big": "Grande",
+    "giant": "Gigante"
+  },
+
+  "items": {
+    "adaga": {
+      "category": "bladed-weapons",
+      "name": "Adaga",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "3",
+        "damage-type": ["piercing"],
+        "properties": "Arremesso, Gêmea, Frágil"
+      }
+    },
+    "faca": {
+      "category": "bladed-weapons",
+      "name": "Faca",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "4",
+        "damage-type": ["cutting"],
+        "properties": "Gêmea"
+      }
+    },
+    "soco-ingles": {
+      "category": "bladed-weapons",
+      "name": "Soco-Inglês",
+      "size": "miniscule",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "2",
+        "damage-type": ["impact"],
+        "properties": "Escondido, Segura"
+      }
+    },
+    "sabre": {
+      "category": "bladed-weapons",
+      "name": "Sabre",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "3",
+        "damage-type": ["cutting"],
+        "properties": "Sorrateira"
+      }
+    },
+    "rapieira": {
+      "category": "bladed-weapons",
+      "name": "Rapieira",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1d4-2",
+        "crit-damage": "5",
+        "damage-type": ["piercing"],
+        "properties": "Investida, Sorrateira"
+      }
+    },
+    "katar": {
+      "category": "bladed-weapons",
+      "name": "Katar",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "3",
+        "damage-type": ["piercing"],
+        "properties": "Segura"
+      }
+    },
+    "khopesh": {
+      "category": "bladed-weapons",
+      "name": "Khopesh",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "3",
+        "damage-type": ["cutting"],
+        "properties": "Gancho"
+      }
+    },
+    "chackram": {
+      "category": "bladed-weapons",
+      "name": "Chackram",
+      "size": "miniscule",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "3",
+        "damage-type": ["cutting"],
+        "properties": "Arremesso, Gêmeo"
+      }
+    },
+    "machete": {
+      "category": "bladed-weapons",
+      "name": "Machete",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "4",
+        "damage-type": ["cutting"],
+        "properties": "Talho"
+      }
+    },
+    "machadinha": {
+      "category": "bladed-weapons",
+      "name": "Machadinha",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "4",
+        "damage-type": ["cutting"],
+        "properties": "Arremesso"
+      }
+    },
+    "dardo-e-corda": {
+      "category": "bladed-weapons",
+      "name": "Dardo e Corda",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "3",
+        "damage-type": ["piercing"],
+        "properties": "Corda, Fluxo"
+      }
+    },
+    "kusarigama": {
+      "category": "bladed-weapons",
+      "name": "Kusarigama",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "4",
+        "damage-type": ["C/I"],
+        "properties": "Corda, Frágil"
+      }
+    },
+    "adaga-de-aparar": {
+      "category": "bladed-weapons",
+      "name": "Adaga de Aparar",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "0",
+        "crit-damage": "4",
+        "damage-type": ["piercing"],
+        "properties": "Gêmea"
+      }
+    },
+    "clava": {
+      "category": "bladed-weapons",
+      "name": "Clava",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "3",
+        "damage-type": ["impact"],
+        "properties": "Talho"
+      }
+    },
+    "martelo-de-mao": {
+      "category": "bladed-weapons",
+      "name": "Martelo de mão",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "4",
+        "damage-type": ["impact"],
+        "properties": "Lenta"
+      }
+    },
+    "espada-curta": {
+      "category": "bladed-weapons",
+      "name": "Espada Curta",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "4",
+        "damage-type": ["cutting"],
+        "properties": "Reforçada"
+      }
+    },
+    "foice": {
+      "category": "bladed-weapons",
+      "name": "Foice",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "4",
+        "damage-type": ["cutting"],
+        "properties": "Gancho"
+      }
+    },
+    "tonfa": {
+      "category": "bladed-weapons",
+      "name": "Tonfa",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "3",
+        "damage-type": ["impact"],
+        "properties": "Segura, Gêmea"
+      }
+    },
+    "chicote": {
+      "category": "bladed-weapons",
+      "name": "Chicote",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "4",
+        "damage-type": ["impact"],
+        "properties": "Corda"
+      }
+    },
+    "azagaia": {
+      "category": "bladed-weapons",
+      "name": "Azagaia",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "4",
+        "damage-type": ["piercing"],
+        "properties": "Arremesso"
+      }
+    },
+    "espada-longa": {
+      "category": "bladed-weapons",
+      "name": "Espada Longa",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "5",
+        "damage-type": ["cutting"],
+        "properties": "Versátil"
+      }
+    },
+    "maca": {
+      "category": "bladed-weapons",
+      "name": "Maça",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "4",
+        "damage-type": ["impact"],
+        "properties": "Quebra"
+      }
+    },
+    "machado": {
+      "category": "bladed-weapons",
+      "name": "Machado",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "4",
+        "crit-damage": "5",
+        "damage-type": ["cutting"],
+        "properties": "Lenta"
+      }
+    },
+    "cimitarra": {
+      "category": "bladed-weapons",
+      "name": "Cimitarra",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "5",
+        "damage-type": ["cutting"],
+        "properties": "Sorrateira, Talho"
+      }
+    },
+    "martelo-de-guerra": {
+      "category": "bladed-weapons",
+      "name": "Martelo de Guerra",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "4",
+        "crit-damage": "5",
+        "damage-type": ["impact"],
+        "properties": "Duas Mãos"
+      }
+    },
+    "espada-de-gancho": {
+      "category": "bladed-weapons",
+      "name": "Espada de Gancho",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "4",
+        "damage-type": ["cutting"],
+        "properties": "Gancho, Gêmea"
+      }
+    },
+    "martelo-meteoro": {
+      "category": "bladed-weapons",
+      "name": "Martelo Meteoro",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "4",
+        "damage-type": ["impact"],
+        "properties": "Corda, Fluxo"
+      }
+    },
+    "espada-carrasca": {
+      "category": "bladed-weapons",
+      "name": "Espada Carrasca",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "4",
+        "damage-type": ["cutting"],
+        "properties": "Versátil"
+      }
+    },
+    "katana": {
+      "category": "bladed-weapons",
+      "name": "Katana",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "5",
+        "damage-type": ["cutting"],
+        "properties": "Sorrateira, Versátil"
+      }
+    },
+    "mangual": {
+      "category": "bladed-weapons",
+      "name": "Mangual",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "5",
+        "damage-type": ["piercing"],
+        "properties": "Lenta, Corda"
+      }
+    },
+    "macuahuitl": {
+      "category": "bladed-weapons",
+      "name": "Macuahuitl",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "Ataque*-1",
+        "crit-damage": "-",
+        "damage-type": ["cutting"],
+        "properties": "Talho"
+      }
+    },
+    "picareta": {
+      "category": "bladed-weapons",
+      "name": "Picareta",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "5",
+        "damage-type": ["piercing"],
+        "properties": "-"
+      }
+    },
+    "manopla": {
+      "category": "bladed-weapons",
+      "name": "Manopla",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "4",
+        "damage-type": ["impact"],
+        "properties": "Complexa*, Gêmea"
+      }
+    },
+    "montante": {
+      "category": "bladed-weapons",
+      "name": "Montante",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "4",
+        "crit-damage": "6",
+        "damage-type": ["cutting"],
+        "properties": "Duas Mãos, Fluxo"
+      }
+    },
+    "lanca": {
+      "category": "bladed-weapons",
+      "name": "Lança",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "5",
+        "damage-type": ["piercing"],
+        "properties": "Arremesso, Extensa, Versátil"
+      }
+    },
+    "marreta": {
+      "category": "bladed-weapons",
+      "name": "Marreta",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "5",
+        "crit-damage": "7",
+        "damage-type": ["impact"],
+        "properties": "Duas Mãos, Lenta, Quebrador"
+      }
+    },
+    "alabarda": {
+      "category": "bladed-weapons",
+      "name": "Alabarda",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "4",
+        "crit-damage": "6",
+        "damage-type": ["C/P"],
+        "properties": "Duas Mãos, Extensa, Investida"
+      }
+    },
+    "tridente": {
+      "category": "bladed-weapons",
+      "name": "Tridente",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "4",
+        "crit-damage": "5",
+        "damage-type": ["piercing"],
+        "properties": "Arremesso, Extensa"
+      }
+    },
+    "gadanha": {
+      "category": "bladed-weapons",
+      "name": "Gadanha",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "7",
+        "damage-type": ["cutting"],
+        "properties": "Duas Mãos, Gancho"
+      }
+    },
+    "corrente-com-cravos": {
+      "category": "bladed-weapons",
+      "name": "Corrente com Cravos",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "5",
+        "damage-type": ["cutting"],
+        "properties": "Duas Mãos, Corda, Talho"
+      }
+    },
+    "lanca-montada": {
+      "category": "bladed-weapons",
+      "name": "Lança Montada",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "6",
+        "damage-type": ["piercing"],
+        "properties": "Extensa, Investida"
+      }
+    },
+    "machado-de-guerra": {
+      "category": "bladed-weapons",
+      "name": "Machado de Guerra",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "6",
+        "crit-damage": "7",
+        "damage-type": ["cutting"],
+        "properties": "Duas Mãos, Lenta"
+      }
+    },
+    "bastao": {
+      "category": "bladed-weapons",
+      "name": "Bastão",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "5",
+        "damage-type": ["impact"],
+        "properties": "Fluxo, Frágil, Versátil"
+      }
+    },
+    "machado-leque": {
+      "category": "bladed-weapons",
+      "name": "Machado Leque",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "6",
+        "damage-type": ["C/I"],
+        "properties": "Fluxo"
+      }
+    },
+    "pique": {
+      "category": "bladed-weapons",
+      "name": "Pique",
+      "size": "giant",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "10",
+        "damage-type": ["piercing"],
+        "properties": "Duas Mãos, Extensa"
+      }
+    },
+    "arco-curto": {
+      "category": "ranged-weapons",
+      "name": "Arco Curto",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "3",
+        "damage-type": ["piercing"],
+        "properties": "-"
+      }
+    },
+    "arco-de-caca": {
+      "category": "ranged-weapons",
+      "name": "Arco de Caça",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "5",
+        "damage-type": ["piercing"],
+        "properties": "-"
+      }
+    },
+    "arco-de-guerra": {
+      "category": "ranged-weapons",
+      "name": "Arco de Guerra",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "4",
+        "damage-type": ["piercing"],
+        "properties": "-"
+      }
+    },
+    "arco-longo": {
+      "category": "ranged-weapons",
+      "name": "Arco Longo",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "4",
+        "crit-damage": "6",
+        "damage-type": ["piercing"],
+        "properties": "Estável"
+      }
+    },
+    "besta-de-mao": {
+      "category": "ranged-weapons",
+      "name": "Besta de Mão",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "4",
+        "damage-type": ["piercing"],
+        "properties": "Escondido / 1"
+      }
+    },
+    "besta": {
+      "category": "ranged-weapons",
+      "name": "Besta",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "5",
+        "damage-type": ["piercing"],
+        "properties": "- / 1"
+      }
+    },
+    "balestra": {
+      "category": "ranged-weapons",
+      "name": "Balestra",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "4",
+        "crit-damage": "6",
+        "damage-type": ["piercing"],
+        "properties": "- / 1"
+      }
+    },
+    "besta-de-repeticao": {
+      "category": "ranged-weapons",
+      "name": "Besta de Repetição",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "4",
+        "damage-type": ["piercing"],
+        "properties": "Tiro Rápido / 8"
+      }
+    },
+    "estilingue": {
+      "category": "ranged-weapons",
+      "name": "Estilingue",
+      "size": "miniscule",
+      "info": {
+        "type": "weapon",
+        "base-damage": "0",
+        "crit-damage": "4",
+        "damage-type": ["impact"],
+        "properties": "Escondido"
+      }
+    },
+    "funda": {
+      "category": "ranged-weapons",
+      "name": "Funda",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "4",
+        "damage-type": ["impact"],
+        "properties": "Quebra"
+      }
+    },
+    "bumerangue": {
+      "category": "ranged-weapons",
+      "name": "Bumerangue",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "3",
+        "damage-type": ["I/C"],
+        "properties": "Retorna"
+      }
+    },
+    "estrela": {
+      "category": "ranged-weapons",
+      "name": "Estrela",
+      "size": "3x Minúsculo",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "4",
+        "damage-type": ["cutting"],
+        "properties": "Escondido"
+      }
+    },
+    "zarabatana": {
+      "category": "ranged-weapons",
+      "name": "Zarabatana",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "3",
+        "damage-type": ["piercing"],
+        "properties": "-"
+      }
+    },
+    "dardo": {
+      "category": "ranged-weapons",
+      "name": "Dardo",
+      "size": "3x Pequeno",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "3",
+        "damage-type": ["piercing"],
+        "properties": "Escondido"
+      }
+    },
+    "hwacha-de-mao": {
+      "category": "ranged-weapons",
+      "name": "Hwacha de Mão",
+      "size": "big",
+      "info": {
+        "type": "weapon",
+        "base-damage": "4",
+        "crit-damage": "6",
+        "damage-type": ["impact"],
+        "properties": "Explosivo / 4"
+      }
+    },
+    "pistola": {
+      "category": "fire-weapons",
+      "name": "Pistola",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "4",
+        "damage-type": ["piercing"],
+        "properties": "- / 1"
+      }
+    },
+    "mosquete": {
+      "category": "fire-weapons",
+      "name": "Mosquete",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "5",
+        "damage-type": ["piercing"],
+        "properties": "- / 1"
+      }
+    },
+    "bacamarte": {
+      "category": "fire-weapons",
+      "name": "Bacamarte",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "3",
+        "crit-damage": "6",
+        "damage-type": ["impact"],
+        "properties": "Explosivo, Q.R. / 1"
+      }
+    },
+    "pimenteira": {
+      "category": "fire-weapons",
+      "name": "Pimenteira",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "2",
+        "crit-damage": "3",
+        "damage-type": ["piercing"],
+        "properties": "Tiro Rápido / 3"
+      }
+    },
+    "carabina": {
+      "category": "fire-weapons",
+      "name": "Carabina",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "1",
+        "crit-damage": "4",
+        "damage-type": ["piercing"],
+        "properties": "Tiro Rápido / 8"
+      }
+    },
+    "cacadeira": {
+      "category": "fire-weapons",
+      "name": "Caçadeira",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "4",
+        "crit-damage": "5",
+        "damage-type": ["impact"],
+        "properties": "Q.R. / 2"
+      }
+    },
+    "canhao-portatil": {
+      "category": "fire-weapons",
+      "name": "Canhão Portátil",
+      "size": "giant",
+      "info": {
+        "type": "weapon",
+        "base-damage": "7",
+        "crit-damage": "10",
+        "damage-type": ["impact"],
+        "properties": "Estável / 1"
+      }
+    },
+    "cajado": {
+      "category": "arcane-weapons",
+      "name": "Cajado",
+      "size": "medium",
+      "info": {
+        "type": "weapon",
+        "base-damage": "-",
+        "crit-damage": "-",
+        "damage-type": ["-"],
+        "properties": "-"
+      }
+    },
+    "varinha": {
+      "category": "arcane-weapons",
+      "name": "Varinha",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "-",
+        "crit-damage": "-",
+        "damage-type": ["-"],
+        "properties": "-"
+      }
+    },
+    "tomo": {
+      "category": "arcane-weapons",
+      "name": "Tomo",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "-",
+        "crit-damage": "-",
+        "damage-type": ["-"],
+        "properties": "-"
+      }
+    },
+    "orbe": {
+      "category": "arcane-weapons",
+      "name": "Orbe",
+      "size": "small",
+      "info": {
+        "type": "weapon",
+        "base-damage": "-",
+        "crit-damage": "-",
+        "damage-type": ["-"],
+        "properties": "-"
+      }
+    },
+    "pingente": {
+      "category": "arcane-weapons",
+      "name": "Pingente",
+      "size": "miniscule",
+      "info": {
+        "type": "weapon",
+        "base-damage": "-",
+        "crit-damage": "-",
+        "damage-type": ["-"],
+        "properties": "-"
+      }
+    },
+    "bota-reforcada": {
+      "category": "clothing-armor",
+      "name": "Bota Reforçada",
+      "info": {
+        "type": "armor",
+        "occupies": "Pés",
+        "bonus": "Ignora Terreno",
+        "properties": "-"
+      }
+    },
+    "jaqueta-de-frio": {
+      "category": "clothing-armor",
+      "name": "Jaqueta de Frio",
+      "info": {
+        "type": "armor",
+        "occupies": "Torso, Braços",
+        "bonus": "Ignora Frio Extremo",
+        "properties": "-"
+      }
+    },
+    "camuflagem": {
+      "category": "clothing-armor",
+      "name": "Camuflagem",
+      "info": {
+        "type": "armor",
+        "occupies": "Cabeça, Torso",
+        "bonus": "Vantagem ao se esconder",
+        "properties": "Complexa"
+      }
+    },
+    "oculos-circular": {
+      "category": "clothing-armor",
+      "name": "Óculos Circular",
+      "info": {
+        "type": "armor",
+        "occupies": "Cabeça",
+        "bonus": "Protege contra cegueira e neblina",
+        "properties": "-"
+      }
+    },
+    "roupa-chique": {
+      "category": "clothing-armor",
+      "name": "Roupa Chique",
+      "info": {
+        "type": "armor",
+        "occupies": "Torso, Pernas",
+        "bonus": "Vantagem em testes com nobreza",
+        "properties": "Chamativa"
+      }
+    },
+    "cinto-de-utilidade": {
+      "category": "clothing-armor",
+      "name": "Cinto de Utilidade",
+      "info": {
+        "type": "armor",
+        "occupies": "Acessório",
+        "bonus": "Sacar item como ação livre",
+        "properties": "-"
+      }
+    },
+    "tunica": {
+      "category": "clothing-armor",
+      "name": "Túnica",
+      "info": {
+        "type": "armor",
+        "occupies": "Torso",
+        "bonus": "+1 PE",
+        "properties": "-"
+      }
+    },
+    "capa": {
+      "category": "clothing-armor",
+      "name": "Capa",
+      "info": {
+        "type": "armor",
+        "occupies": "Torso",
+        "bonus": "+2 PE",
+        "properties": "Chamativa"
+      }
+    },
+    "manto": {
+      "category": "clothing-armor",
+      "name": "Manto",
+      "info": {
+        "type": "armor",
+        "occupies": "Torso, Membros",
+        "bonus": "Esconde identidade",
+        "properties": "Pesada"
+      }
+    },
+    "mochila-pequena": {
+      "category": "clothing-armor",
+      "name": "Mochila Pequena",
+      "info": {
+        "type": "armor",
+        "occupies": "-",
+        "bonus": "+3 Espaços",
+        "properties": "-"
+      }
+    },
+    "mochila-media": {
+      "category": "clothing-armor",
+      "name": "Mochila Média",
+      "info": {
+        "type": "armor",
+        "occupies": "-",
+        "bonus": "+5 Espaços",
+        "properties": "-"
+      }
+    },
+    "mochila-grande": {
+      "category": "clothing-armor",
+      "name": "Mochila Grande",
+      "info": {
+        "type": "armor",
+        "occupies": "Torso",
+        "bonus": "+7 Espaços",
+        "properties": "Pesada quando cheia"
+      }
+    },
+    "armadura-batida": {
+      "category": "clothing-armor",
+      "name": "Armadura Batida",
+      "info": {
+        "type": "armor",
+        "occupies": "Torso, Membros",
+        "bonus": "+2 PV",
+        "properties": "-"
+      }
+    },
+    "armadura-de-cota": {
+      "category": "clothing-armor",
+      "name": "Armadura de Cota",
+      "info": {
+        "type": "armor",
+        "occupies": "Torso, Cabeça",
+        "bonus": "+5 PV / -2 PE",
+        "properties": "-"
+      }
+    },
+    "armadura-de-pele": {
+      "category": "clothing-armor",
+      "name": "Armadura de Pele",
+      "info": {
+        "type": "armor",
+        "occupies": "Torso",
+        "bonus": "2 Resistência / -1 PE",
+        "properties": "-"
+      }
+    },
+    "meia-armadura": {
+      "category": "clothing-armor",
+      "name": "Meia Armadura",
+      "info": {
+        "type": "armor",
+        "occupies": "Torso, Membros",
+        "bonus": "+7 PV / -4 PE",
+        "properties": "Chamativa"
+      }
+    },
+    "armadura-completa": {
+      "category": "clothing-armor",
+      "name": "Armadura Completa",
+      "info": {
+        "type": "armor",
+        "occupies": "Corpo Todo",
+        "bonus": "+10 PV / -6 PE",
+        "properties": "Complexa, Pesada, Chamativa"
+      }
+    },
+    "broquel": {
+      "category": "shields",
+      "name": "Broquel",
+      "size": "small",
+      "info": {
+        "type": "shield",
+        "blocks": "4 ou +"
+      }
+    },
+    "escudo-redondo": {
+      "category": "shields",
+      "name": "Escudo Redondo",
+      "size": "medium",
+      "info": {
+        "type": "shield",
+        "blocks": "3 ou +"
+      }
+    },
+    "escudo-triangular": {
+      "category": "shields",
+      "name": "Escudo Triangular",
+      "size": "medium",
+      "info": {
+        "type": "shield",
+        "blocks": "3 ou +"
+      }
+    },
+    "escudo-longo": {
+      "category": "shields",
+      "name": "Escudo Longo",
+      "size": "big",
+      "info": {
+        "type": "shield",
+        "blocks": "2 ou +"
+      }
+    },
+    "escudo-paves": {
+      "category": "shields",
+      "name": "Escudo Pavês",
+      "size": "big",
+      "info": {
+        "type": "shield",
+        "blocks": "2 ou +"
+      }
+    },
+    "ferramentas-de": {
+      "category": "tools",
+      "name": "Ferramentas de ()",
+      "size": "small",
+      "info": {
+        "type": "tool",
+        "group": "Trabalho",
+        "function": "Remove a desvantagem do teste que as usa"
+      }
+    },
+    "pa": {
+      "category": "tools",
+      "name": "Pá",
+      "size": "medium",
+      "info": {
+        "type": "tool",
+        "group": "Trabalho",
+        "function": "Cava sem teste"
+      }
+    },
+    "pe-de-cabra": {
+      "category": "tools",
+      "name": "Pé de Cabra",
+      "size": "medium",
+      "info": {
+        "type": "tool",
+        "group": "Trabalho",
+        "function": "Arromba fechaduras sem teste"
+      }
+    },
+    "tocha": {
+      "category": "tools",
+      "name": "Tocha",
+      "size": "medium",
+      "info": {
+        "type": "tool",
+        "group": "Iluminação",
+        "function": "Ilumina um raio de 10 metros"
+      }
+    },
+    "lampiao": {
+      "category": "tools",
+      "name": "Lampião",
+      "size": "small",
+      "info": {
+        "type": "tool",
+        "group": "Iluminação",
+        "function": "Ilumina um raio de 7 metros, pode ser pendurado"
+      }
+    },
+    "panela-s": {
+      "category": "tools",
+      "name": "Panela(s)",
+      "size": "small",
+      "info": {
+        "type": "tool",
+        "group": "Cozinha",
+        "function": "Esquenta comida sem estragar"
+      }
+    },
+    "caldeirao": {
+      "category": "tools",
+      "name": "Caldeirão",
+      "size": "big",
+      "info": {
+        "type": "tool",
+        "group": "Cozinha",
+        "function": "Usado para sopas e poções em grande escala"
+      }
+    },
+    "garrafa-s": {
+      "category": "tools",
+      "name": "Garrafa(s)",
+      "size": "miniscule",
+      "info": {
+        "type": "tool",
+        "group": "Cozinha",
+        "function": "Conserva líquidos"
+      }
+    },
+    "gazua": {
+      "category": "tools",
+      "name": "Gazua",
+      "size": "miniscule",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Usada para destrancar fechaduras"
+      }
+    },
+    "corda": {
+      "category": "tools",
+      "name": "Corda",
+      "size": "1 Esp/5m",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Uso geral"
+      }
+    },
+    "pano": {
+      "category": "tools",
+      "name": "Pano",
+      "size": "1 Esp/3m",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Usado para tecidos, roupas, capas etc."
+      }
+    },
+    "luneta": {
+      "category": "tools",
+      "name": "Luneta",
+      "size": "miniscule",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Ver longas distâncias e analisar inimigos"
+      }
+    },
+    "boleadeira": {
+      "category": "tools",
+      "name": "Boleadeira",
+      "size": "medium",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Arremessar para amarrar e derrubar (teste de agilidade)"
+      }
+    },
+    "instrumento-musical": {
+      "category": "tools",
+      "name": "Instrumento Musical",
+      "size": "Variável",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Aumenta alcance sonoro / +2 em testes de performar"
+      }
+    },
+    "saco-largo": {
+      "category": "tools",
+      "name": "Saco Largo",
+      "size": "medium",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Armazena itens (4 espaços)"
+      }
+    },
+    "brinquedo": {
+      "category": "tools",
+      "name": "Brinquedo",
+      "size": "miniscule",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Vantagem em testes de distrair e confundir"
+      }
+    },
+    "disfarce": {
+      "category": "tools",
+      "name": "Disfarce",
+      "size": "small",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Permite mudar aparência"
+      }
+    },
+    "piolet": {
+      "category": "tools",
+      "name": "Piolet",
+      "size": "small",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Vantagem em testes de escalar"
+      }
+    },
+    "saco-de-dormir": {
+      "category": "tools",
+      "name": "Saco de Dormir",
+      "size": "medium",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Descanso curto recupera +5 PV e PE"
+      }
+    },
+    "cantil": {
+      "category": "tools",
+      "name": "Cantil",
+      "size": "small",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Guarda água purificada (não conserva)"
+      }
+    },
+    "pederneira": {
+      "category": "tools",
+      "name": "Pederneira",
+      "size": "small",
+      "info": {
+        "type": "tool",
+        "group": "Utilitários",
+        "function": "Usado para fazer fogo"
+      }
+    },
+    "livro": {
+      "category": "tools",
+      "name": "Livro",
+      "size": "small",
+      "info": {
+        "type": "tool",
+        "group": "Exotérico",
+        "function": "Anotar feitiços e runas"
+      }
+    },
+    "giz-magico": {
+      "category": "tools",
+      "name": "Giz Mágico",
+      "size": "miniscule",
+      "info": {
+        "type": "tool",
+        "group": "Exotérico",
+        "function": "Protege círculos mágicos de serem apagados"
+      }
+    },
+    "bomba": {
+      "category": "consumables",
+      "name": "Bomba",
+      "size": "miniscule",
+      "info": {
+        "type": "consumable",
+        "effect": "5 de dano (I) num raio de 5 metros"
+      }
+    },
+    "molotov": {
+      "category": "consumables",
+      "name": "Molotov",
+      "size": "miniscule",
+      "info": {
+        "type": "consumable",
+        "effect": "Aplica Fogo e Queimando num raio de 5 metros"
+      }
+    },
+    "cortina-de-fumaca": {
+      "category": "consumables",
+      "name": "Cortina de Fumaça",
+      "size": "miniscule",
+      "info": {
+        "type": "consumable",
+        "effect": "Faz uma “Neblina” num raio de 7 metros"
+      }
+    },
+    "atadura": {
+      "category": "consumables",
+      "name": "Atadura",
+      "size": "miniscule",
+      "info": {
+        "type": "consumable",
+        "effect": "Para Sangrando e cura 2 PV"
+      }
+    },
+    "kit-medico": {
+      "category": "consumables",
+      "name": "Kit Médico",
+      "size": "medium",
+      "info": {
+        "type": "consumable",
+        "effect": "Para Sangrando e Veneno e cura 6 PV"
+      }
+    },
+    "incenso": {
+      "category": "consumables",
+      "name": "Incenso",
+      "size": "miniscule",
+      "info": {
+        "type": "consumable",
+        "effect": "Aumenta danos p/fontes Mágicas em +3 numa área de 5 metros (2 turnos)"
+      }
+    },
+    "opioides": {
+      "category": "consumables",
+      "name": "Opioides",
+      "size": "miniscule",
+      "info": {
+        "type": "consumable",
+        "effect": "Recupera 2 PS. Aplica Tonto"
+      }
+    },
+    "injetor-de-energia": {
+      "category": "consumables",
+      "name": "Injetor de Energia",
+      "size": "small",
+      "info": {
+        "type": "consumable",
+        "effect": "Aumenta movimentação em 5 metros, +2 em testes de Agilidade. Tira 2 PV"
+      }
+    },
+    "pocao-menor": {
+      "category": "consumables",
+      "name": "Poção Menor",
+      "size": "third_miniscule",
+      "info": {
+        "type": "consumable",
+        "effect": "Vários"
+      }
+    },
+    "pocao": {
+      "category": "consumables",
+      "name": "Poção",
+      "size": "miniscule",
+      "info": {
+        "type": "consumable",
+        "effect": "Vários"
+      }
+    },
+    "pocao-maior": {
+      "category": "consumables",
+      "name": "Poção Maior",
+      "size": "small",
+      "info": {
+        "type": "consumable",
+        "effect": "Vários"
+      }
+    }
+  }
+}

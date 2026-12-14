@@ -1,0 +1,23 @@
+.holder {
+  background-color: var(--BackgroundColorLight);
+	box-shadow: inset 0px 0px 12px 4px var(--BackgroundColor);
+
+  border-left: 2px solid var(--MainColor);
+  border-right: 2px solid var(--MainColor);
+  border-radius: 8px;
+
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+@media screen and (width <= 600px) {
+  .holder { padding: 16px; }
+}
+
+@media screen and (width > 600px) and (width <= 1024px) {
+  .holder { padding: 18px; }
+}
+
+@media screen and (width > 1024px) {
+  .holder { padding: 22px; }
+}

@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Math&family=Noto+Sans+Symbols:wght@100..900&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap');
+
+.font-default * {
+	font-family: "Old Standard TT", serif;
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Emoji";
+	src: url("https://fonts.gstatic.com/s/notosanssymbols2/v1/placeholder.woff2");
+}
+
+.font-default * { font-family: "Old Standard TT", "Noto Emoji", serif; }
+
+/* Links */
+a { color: var(--LinkTextColor); }
+
+/* Headers */
+h1,	h2 {
+	padding: 20px 20px 20px 20px;
+	margin: 0;
+
+	color: var(--MainColor);
+	text-shadow: var(--MainShadowColor) 2px 2px;
+	justify-content: center;
+}
+
+/* Lines */
+.text-lines, .title-lines {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.title-lines { gap: 16px; }
+.text-lines { gap: 4px; }
+
+.title-lines::before,
+.title-lines::after {
+    content: "";
+    flex: 1 1 0;
+
+    height: 4px;
+    max-width: 128px;
+
+    background: var(--MainColor);
+    box-shadow: 3px 3px 0 var(--MainShadowColor);
+}
+
+.text-lines::before,
+.text-lines::after {
+    content: "";
+    flex: 1 1 0;
+
+    height: 2px;
+    max-width: 28px;
+
+    background: var(--GeneralTextColor);
+}
+
+/*TODO: To be done*/
+.font-size-text-s { font-size: clamp(8px, 3vw, 16px); }
+.font-size-table { font-size: clamp(10px, 2vw, 24px); }
+.font-size-input input { font-size: clamp(14px, 4vw, 20px); }
+
+@media screen and (width <= 600px) {
+	* { font-size: 18px; }
+	h1 { font-size: 40px; }
+	h2 { font-size: 28px; }
+	
+}
+
+@media screen and (width > 600px) and (width <= 1024px) {
+	* { font-size: 22px; }
+	h1 { font-size: 64px; }
+	h2 { font-size: 48px; }
+	
+}
+
+@media screen and (width > 1024px) {
+	* { font-size: 24px; }
+	h1 { font-size: 96px; }
+	h2 { font-size: 64px; }
+
+}

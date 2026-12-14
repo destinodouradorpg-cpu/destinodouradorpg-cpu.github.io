@@ -1,0 +1,39 @@
+footer {
+	width: 100vw;
+
+	padding: 8px 0 8px 0;
+	background-color: #000000ee /*var(--BackgroundColorLight)*/;
+	
+	border-top: 2px dashed var(--GeneralTextColor);
+	box-shadow: inset 0px 0px 12px 4px var(--BackgroundColor);
+}
+
+#footer-content{
+	margin-bottom: 12px;
+
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	
+	justify-content: center;
+
+	gap: 16px 32px;
+}
+
+#footer-credits {
+	display: flex;
+	flex-direction: column;
+}
+
+#footer-social-content {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+#footer-terms-n-privacy {
+	display: flex;
+	flex-direction: column;
+}
+
+#footer-bottom { margin-top: 8px; }

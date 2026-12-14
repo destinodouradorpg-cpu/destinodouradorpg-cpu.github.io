@@ -32,3 +32,32 @@ button.alt-color {
         inset 4px 4px 4px var(--MainShadowColorDark),
         4px 4px 4px rgba(0, 0, 0, .4);
 }
+
+button.flat-color {
+    color: var(--GeneralTextColor);
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+button.drawer-button {
+    color: var(--GeneralTextColor);
+    background: transparent;
+
+    border: none;
+    border-bottom: 1px solid var(--GeneralTextColor);
+
+    border-radius: 0;
+}
+
+@media screen and (width <= 600px) {
+    button { padding: 10px; font-size: 20px; }
+}
+
+@media screen and (width > 600px) and (width <= 1024px) {
+    button { padding: 12px; font-size: 22px; }
+}
+
+@media screen and (width > 1024px) {
+    button { padding: 14px; font-size: 24px; }
+}

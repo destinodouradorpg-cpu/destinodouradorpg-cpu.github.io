@@ -1,0 +1,43 @@
+.prompt {
+	padding: 16px;
+
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+
+	border-left: 2px solid var(--MainColor);
+	border-right: 2px solid var(--MainColor);
+	
+	box-shadow: 
+		inset -4px 0 6px -6px var(--MainColor),
+		inset 4px 0 6px -6px var(--MainColor);
+
+	border-radius: 8px;
+	background-color: rgba(0, 0, 0, 0.8);
+
+	align-self: center;
+
+}
+
+.prompt button {padding: 8px 18px;}
+
+.prompt .button-holder {
+	display: flex;
+	justify-content: center;
+	gap: 16px;
+}
+
+.prompt-container {
+	position: fixed;
+	z-index: 10;
+	inset: 0;
+
+	justify-content: center;
+	align-items: center;
+
+	width: 100%;
+	height: 100%;
+
+	background-color: rgba(0, 0, 0, .75);
+	display: flex;
+}

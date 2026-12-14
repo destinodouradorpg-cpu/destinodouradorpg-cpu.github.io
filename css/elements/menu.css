@@ -1,0 +1,53 @@
+#menu {
+	position: fixed;
+	padding: 0 8px;
+
+	top: 0;
+	right: -258px;
+
+	width: 242px;
+	height: 100%;
+
+	background-image: linear-gradient(0, var(--BackgroundColor), var(--BackgroundColorLight));
+
+	padding-top: 20px;
+	transition: right 0.3s ease;
+
+	z-index: 5;
+}
+
+#menu-button {
+	position: fixed;
+	right: 18px;
+	bottom: 18px;
+
+	padding: 6px;
+	cursor: pointer;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	z-index: 6;
+}
+
+#menu-button img {
+	width: 32px; height: 32px;
+	pointer-events: none;
+}
+
+#menu.active { right: 0;}
+#menu h2 { padding: 10px 4px; }
+#menu a {
+	display: block;
+	padding: 10px 10px;
+
+	text-decoration: none;
+
+	border-radius: 3px;
+}
+
+#menu a:hover {
+	border-left: 2px solid var(--LinkTextColor);
+	border-right: 2px solid var(--LinkTextColor);
+}
