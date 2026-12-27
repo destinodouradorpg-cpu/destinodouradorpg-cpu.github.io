@@ -40,16 +40,80 @@ function set_item_info(item_id) {
   const item = item_data.items[item_id]
   const info_header = document.querySelector("#equip-info-section-holder")
 
-  info_header.innerHTML = `<div>
+  let info_header_elements = `<div>
       <span class="text-lines">Info</span>
       <div class="equip-info-section">
           <span>Nome: ${item.name}</span>
           <span>Tamanho: ${item.size ? item_data.sizes[item.size] : "---"}</span>
       </div>
   </div>`;
+  
+  switch (item.info.type) {
+    case "weapon":
+      let damage_types = ""
+      const item_damage_types = item.info["damage-type"]
+
+      for (const type of item_damage_types) {
+        let type_name = item_data["damage-types"][type]
+        if (type_name) damage_types += type_name
+        if (type_name && type != item_damage_types[item_damage_types.length -1]) {
+          damage_types += ", "
+        }
+      }
+
+      if (damage_types == "") damage_types = "---"
+
+      info_header_elements += `<div>
+        <span class="text_lines">Arma</span>
+        <div class="equip-info-section">
+          <span>Dano Base: ${item.info["base-damage"]}</span>
+          <span>Dano Crítico: ${item.info["crit-damage"]}</span>
+          <span>Tipo de Dano: ${damage_types}</span>
+        </div>
+      </div>`
+      break;
+    case "armor":
+      info_header_elements += `<div>
+        <span class="text_lines">Armadura</span>
+        <div class="equip-info-section">
+          <span>Ocupa: ${item.info["occupies"]}</span>
+          <span>Bonus: ${item.info["bonus"]}</span>
+        </div>
+      </div>`
+      break;
+    case "shield":
+      info_header_elements += `<div>
+        <span class="text_lines">Escudo</span>
+        <div class="equip-info-section">
+          <span>Bloqueio: ${item.info["blocks"]}</span>
+        </div>
+      </div>`
+      break;
+    case "tool":
+      info_header_elements += `<div>
+        <span class="text_lines">Ferramenta</span>
+        <div class="equip-info-section">
+          <span>Tipo: ${item.info["group"]}</span>
+          <span>Função: ${item.info["function"]}</span>
+        </div>
+      </div>`
+      break;
+    case "consumable":
+      info_header_elements += `<div>
+        <span class="text_lines">Consumível</span>
+        <div class="equip-info-section">
+          <span>Efeito: ${item.info["effect"]}</span>
+        </div>
+      </div>`
+      break;
+  }
+  
+  info_header.innerHTML = info_header_elements
 
   const property = item.info.properties
-  if (property) document.querySelector("#property-text")["innerText"] = property
+  const property_element = document.querySelector("#property-text")
+  if (property) property_element["innerText"] = property
+  else property_element["innerText"] = "---"
 }
 
 window["set_item_info"] = set_item_info;

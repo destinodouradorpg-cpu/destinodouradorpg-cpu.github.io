@@ -166,7 +166,7 @@
         "type": "weapon",
         "base-damage": "2",
         "crit-damage": "4",
-        "damage-type": ["C/I"],
+        "damage-type": ["cutting","impact"],
         "properties": "Corda, Frágil"
       }
     },
@@ -393,7 +393,7 @@
       "info": {
         "type": "weapon",
         "base-damage": "Ataque*-1",
-        "crit-damage": "-",
+        "crit-damage": "---",
         "damage-type": ["cutting"],
         "properties": "Talho"
       }
@@ -407,7 +407,7 @@
         "base-damage": "1",
         "crit-damage": "5",
         "damage-type": ["piercing"],
-        "properties": "-"
+        "properties": "---"
       }
     },
     "manopla": {
@@ -466,7 +466,7 @@
         "type": "weapon",
         "base-damage": "4",
         "crit-damage": "6",
-        "damage-type": ["C/P"],
+        "damage-type": ["cutting","piercing"],
         "properties": "Duas Mãos, Extensa, Investida"
       }
     },
@@ -550,7 +550,7 @@
         "type": "weapon",
         "base-damage": "3",
         "crit-damage": "6",
-        "damage-type": ["C/I"],
+        "damage-type": ["cutting","impact"],
         "properties": "Fluxo"
       }
     },
@@ -575,7 +575,7 @@
         "base-damage": "1",
         "crit-damage": "3",
         "damage-type": ["piercing"],
-        "properties": "-"
+        "properties": "---"
       }
     },
     "arco-de-caca": {
@@ -587,7 +587,7 @@
         "base-damage": "2",
         "crit-damage": "5",
         "damage-type": ["piercing"],
-        "properties": "-"
+        "properties": "---"
       }
     },
     "arco-de-guerra": {
@@ -599,7 +599,7 @@
         "base-damage": "3",
         "crit-damage": "4",
         "damage-type": ["piercing"],
-        "properties": "-"
+        "properties": "---"
       }
     },
     "arco-longo": {
@@ -694,7 +694,7 @@
         "type": "weapon",
         "base-damage": "2",
         "crit-damage": "3",
-        "damage-type": ["I/C"],
+        "damage-type": ["cutting", "impact"],
         "properties": "Retorna"
       }
     },
@@ -719,7 +719,7 @@
         "base-damage": "1",
         "crit-damage": "3",
         "damage-type": ["piercing"],
-        "properties": "-"
+        "properties": "---"
       }
     },
     "dardo": {
@@ -836,10 +836,10 @@
       "size": "medium",
       "info": {
         "type": "weapon",
-        "base-damage": "-",
-        "crit-damage": "-",
-        "damage-type": ["-"],
-        "properties": "-"
+        "base-damage": "---",
+        "crit-damage": "---",
+        "damage-type": ["---"],
+        "properties": "---"
       }
     },
     "varinha": {
@@ -848,10 +848,10 @@
       "size": "small",
       "info": {
         "type": "weapon",
-        "base-damage": "-",
-        "crit-damage": "-",
-        "damage-type": ["-"],
-        "properties": "-"
+        "base-damage": "---",
+        "crit-damage": "---",
+        "damage-type": ["---"],
+        "properties": "---"
       }
     },
     "tomo": {
@@ -860,10 +860,10 @@
       "size": "small",
       "info": {
         "type": "weapon",
-        "base-damage": "-",
-        "crit-damage": "-",
-        "damage-type": ["-"],
-        "properties": "-"
+        "base-damage": "---",
+        "crit-damage": "---",
+        "damage-type": ["---"],
+        "properties": "---"
       }
     },
     "orbe": {
@@ -872,10 +872,10 @@
       "size": "small",
       "info": {
         "type": "weapon",
-        "base-damage": "-",
-        "crit-damage": "-",
-        "damage-type": ["-"],
-        "properties": "-"
+        "base-damage": "---",
+        "crit-damage": "---",
+        "damage-type": ["---"],
+        "properties": "---"
       }
     },
     "pingente": {
@@ -884,10 +884,10 @@
       "size": "miniscule",
       "info": {
         "type": "weapon",
-        "base-damage": "-",
-        "crit-damage": "-",
-        "damage-type": ["-"],
-        "properties": "-"
+        "base-damage": "---",
+        "crit-damage": "---",
+        "damage-type": ["---"],
+        "properties": "---"
       }
     },
     "bota-reforcada": {
@@ -897,7 +897,7 @@
         "type": "armor",
         "occupies": "Pés",
         "bonus": "Ignora Terreno",
-        "properties": "-"
+        "properties": "---"
       }
     },
     "jaqueta-de-frio": {
@@ -907,7 +907,7 @@
         "type": "armor",
         "occupies": "Torso, Braços",
         "bonus": "Ignora Frio Extremo",
-        "properties": "-"
+        "properties": "---"
       }
     },
     "camuflagem": {
@@ -927,7 +927,7 @@
         "type": "armor",
         "occupies": "Cabeça",
         "bonus": "Protege contra cegueira e neblina",
-        "properties": "-"
+        "properties": "---"
       }
     },
     "roupa-chique": {
@@ -947,7 +947,7 @@
         "type": "armor",
         "occupies": "Acessório",
         "bonus": "Sacar item como ação livre",
-        "properties": "-"
+        "properties": "---"
       }
     },
     "tunica": {
@@ -957,7 +957,7 @@
         "type": "armor",
         "occupies": "Torso",
         "bonus": "+1 PE",
-        "properties": "-"
+        "properties": "---"
       }
     },
     "capa": {
@@ -985,9 +985,9 @@
       "name": "Mochila Pequena",
       "info": {
         "type": "armor",
-        "occupies": "-",
+        "occupies": "---",
         "bonus": "+3 Espaços",
-        "properties": "-"
+        "properties": "---"
       }
     },
     "mochila-media": {
@@ -995,9 +995,9 @@
       "name": "Mochila Média",
       "info": {
         "type": "armor",
-        "occupies": "-",
+        "occupies": "---",
         "bonus": "+5 Espaços",
-        "properties": "-"
+        "properties": "---"
       }
     },
     "mochila-grande": {
@@ -1017,7 +1017,7 @@
         "type": "armor",
         "occupies": "Torso, Membros",
         "bonus": "+2 PV",
-        "properties": "-"
+        "properties": "---"
       }
     },
     "armadura-de-cota": {
@@ -1027,7 +1027,7 @@
         "type": "armor",
         "occupies": "Torso, Cabeça",
         "bonus": "+5 PV / -2 PE",
-        "properties": "-"
+        "properties": "---"
       }
     },
     "armadura-de-pele": {
@@ -1037,7 +1037,7 @@
         "type": "armor",
         "occupies": "Torso",
         "bonus": "2 Resistência / -1 PE",
-        "properties": "-"
+        "properties": "---"
       }
     },
     "meia-armadura": {
